@@ -1,6 +1,6 @@
 # Projeto exemplo
 
-MOstrar as configurar do Maven no arquivo pom.xml e operações do Git
+Mostrar as configurar do Maven no arquivo pom.xml e operações do Git.
 
 ## Informações deste projeto:
 
